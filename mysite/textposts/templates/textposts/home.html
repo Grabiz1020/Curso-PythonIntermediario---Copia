@@ -46,9 +46,9 @@ Se quiser usar alguma coisa aqui, só dê os créditos, pls :)
     <h2>Última Arte</h2>
     {% if image %}
     {% if image.visible %}
-    <div class="myart" style="margin-bottom: 25px;">
+    <div class="myart slideup" style="margin-bottom: 25px;">
         <a href="/art">
-            <div class="slideup">
+            <div>
                 <img src="{{ image.image.url }}" alt="{{ image.title }}" style="height: 200px;">
                 <p>{{ image.title }}</p>
             </div>
