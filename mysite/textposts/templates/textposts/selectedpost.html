@@ -5,16 +5,20 @@
 {% block content %}
 
 <div>
-    <a class="button" href='/text'>Retornar ao Mural de Posts</a>
+    <a class="button" href='/text' style="margin-bottom: 10px;">
+        <img src="/media/images/site_assets/icons/icon_back.png" alt="back">
+    </a>
     <div class="post-header">
         {% if post.image %}
         <img src='{{ post.image.url }}' alt="{{ post.title }}">
         {% else %}
         <img src="/media/images/textbanners/banner_placeholder.png" alt="{{ post.title }}">
         {% endif %}
+        <div class="division">
         <h1 style="text-align: center;">{{ post.title }}</h1>
         <h3 style="text-align: center;">{{ post.subtitle }}</h3>
         <h5 style="text-align: center;">{{ post.date }}</h5>
+        </div>
     </div>
     <div class="post-content slideup">
     <p>{{ post.text|linebreaks }}</p>

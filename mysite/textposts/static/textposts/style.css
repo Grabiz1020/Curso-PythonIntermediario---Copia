@@ -9,13 +9,12 @@
 /* Configurações gerais */
 body {
     font-family: 'SCE', 'SCE', 'SCE', sans-serif;
-    background-image: url(/media/images/site_assets/background.png);
+    background-image: url(/media/images/site_assets/background.webp);
     background-repeat: repeat;
     background-position: center center;
     background-attachment: fixed;
     background-size:cover;
     color: #111016;
-
     min-height: 100vh;
 
     display: flex;
@@ -72,26 +71,27 @@ body::after {
 /* Fonts */
 /* Regular */
 @font-face {
+    font-family: 'Jersey20';
+    src: url('/static/textposts/Jersey20-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+@font-face {
     font-family: 'SCE';
     src: url('/static/textposts/SCE-PS3-RD-R-LATIN.TTF') format('truetype');
     font-weight: 400;
     font-style: normal;
 }
 
-/* Bold */
-@font-face {
-    font-family: 'SCE';
-    src: url('/static/textposts/SCE-PS3-RD-R-LATIN.TTF') format('truetype');
-    font-weight: 700;
-    font-style: normal;
-}
 
 /* Light */
 @font-face {
     font-family: 'SCE';
     src: url('/static/textposts/SCE-PS3-RD-LI-LATIN.TTF') format('truetype');
     font-weight: 300;
-    font-style: normal;
+    font-style: italic;
 }
 
 
@@ -111,7 +111,7 @@ body::after {
 header {
     background-color: #111016;
     color: white;
-
+    outline: 4px double #81858a70;
     padding: 15px;
 }
 
@@ -131,14 +131,15 @@ main {
     margin: 30px auto;
     padding: 27px;
     color: azure;
-    background-color: #111016; 
+    background-color: #111016;
+    outline: 4px double #81858a70;
     border-radius: 5px;
 }
 
 
-h1 {
-    font-family: 'SCE', sans-serif;
-    font-weight: 700;
+h1, h2, h3, h4 {
+    font-family: 'Jersey20', sans-serif;
+    font-weight: 400;
 }
 
 p {
@@ -168,11 +169,12 @@ a {
 }
 
 .button {
-    font-family: 'SCE', 'SCE', 'SCE', sans-serif;
+    font-family: 'Jersey20', sans-serif;
+    font-size: x-large;
     text-align: center;
     display: inline-block;
     padding: 1px;
-    background-color: #007bff;
+    background-color: #143e5275;
     color: white;
     text-decoration: none;
     border-radius: 2px;
@@ -266,6 +268,7 @@ a {
     border-radius: 5px;
     padding: 15px;
     margin-bottom: 5px;
+    outline: 4px double #81858a1e;
 }
 
 /* My Art */
@@ -311,7 +314,7 @@ a {
 footer {
     background-color:  #111016;
     color: white;
-
+    outline: 4px double #81858a70;
     padding: 10px;
     text-align: center;
 }
