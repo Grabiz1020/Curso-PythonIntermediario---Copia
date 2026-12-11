@@ -9,7 +9,7 @@
 /* Configurações gerais */
 body {
     font-family: 'SCE', 'SCE', 'SCE', sans-serif;
-    background-image: url(/media/images/site_assets/background.webp);
+    background-image: url(/static/images/site_assets/background.webp);
     background-repeat: repeat;
     background-position: center center;
     background-attachment: fixed;
